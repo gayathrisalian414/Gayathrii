@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grovia - Plant Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #9bd37f;
+        }
+
+        /* Flash Bar */
+        .flash-bar {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #9bd37f;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #1b5e20;
+        }
+
+        .cart {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* Search */
+        .search-container {
+            padding: 15px 40px;
+            background: white;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('hero.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            background-color: #2e7d32;
+            border: none;
+            color: rgb(135, 219, 124);
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        /* Categories */
+        .section {
+            padding: 40px;
+        }
+
+        .section h2 {
+            text-align: center;
+            color: #1b5e20;
+            margin-bottom: 30px;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .category {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            text-align: center;
+            width: 180px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Products */
+        .products {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product-card h4 {
+            margin: 10px 0 5px;
+        }
+
+        .price {
+            color: #1b5e20;
+            font-weight: bold;
+        }
+
+        .product-card button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="flash-bar">
+    ⚡ Flash Sale | Live Now
+</div>
+
+<div class="navbar">
+    <div class="logo">Grovia</div>
+    <div class="About">
+        <a href="about.html">About Us🍃</a>
+    </div>
+</div>
+
+<div class="search-container">
+    <input type="text" placeholder="Search for plants..." class="search-bar">
+</div>
+
+<div class="hero">
+    <div>
+        <h1>Bring Nature Home 🌿</h1>
+        <button><a href="login.html">Shop Now</a>
+        </button>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Shop by Category</h2>
+    <div class="categories">
+        <div class="category"> 
+            <a href="index.html">Plants</a>
+        </div>
+        <div class="category">
+            <a href="seed.html">Seeds</a>
+        </div>
+        <div class="category">
+            <a href="pots.html">Pots & Planters</a>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Featured Plants</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="red.jpg">
+            <h4>Agloanema Red Plant</h4>
+            <div class="price">$199</div>
+            <button><a href="cart.html">Add to cart</a>
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="chilliiiiii.jpg">
+            <h4>Green Chilli Seeds</h4>
+            <div class="price">$699</div>
+            <button><a href="cart.html">Add to cart</a>
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="f3.jpg">
+            <h4>Trillum Wooden Stand</h4>
+            <div class="price">$199</div>
+            <button><a href="cart.html">Add to cart </a>
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Grovia | Grow With Love 🌱
+</div>
+
+</body>
+</html>
